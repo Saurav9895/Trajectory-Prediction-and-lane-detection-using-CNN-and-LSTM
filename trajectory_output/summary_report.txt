@@ -1,0 +1,12 @@
+Trajectory Prediction Model Results
+========================================
+
+Total images processed: 7
+Model architecture: CNN (ResNet18) + LSTM + Prediction Heads
+Output files:
+- predictions.json: Detailed numerical results
+- prediction_*.png: Visualization images
+- summary_report.txt: This report
+
+Average lane width: 0.373
+Average prediction confidence: 0.780

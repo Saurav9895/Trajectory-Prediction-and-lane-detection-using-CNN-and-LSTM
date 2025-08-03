@@ -1,0 +1,25 @@
+Trajectory Prediction with Lane and Vehicle Detection Results
+============================================================
+
+Total images processed: 8
+Model used: yolo_enhanced_trajectory_model.pth
+YOLO Integration: [ACTIVE]
+Output directory: trajectory_prediction_output
+
+Files generated:
+- prediction_1.png (visualization)
+- result_1.json (numerical data)
+- prediction_2.png (visualization)
+- result_2.json (numerical data)
+- prediction_3.png (visualization)
+- result_3.json (numerical data)
+- prediction_4.png (visualization)
+- result_4.json (numerical data)
+- prediction_5.png (visualization)
+- result_5.json (numerical data)
+- prediction_6.png (visualization)
+- result_6.json (numerical data)
+- prediction_7.png (visualization)
+- result_7.json (numerical data)
+- prediction_8.png (visualization)
+- result_8.json (numerical data)
